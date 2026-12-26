@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chinese EmoBank | Lung-Hao Lee</title><meta name="description" content="Valence–arousal resources for Chinese dimensional sentiment analysis.">
+<link rel="canonical" href="https://lunghaolee.github.io/emobank.html"><link rel="icon" href="icon.svg"><link rel="alternate" type="application/rss+xml" href="news.xml" title="News">
+<meta property="og:title" content="Chinese EmoBank | Lung-Hao Lee"><meta property="og:type" content="website"><meta property="og:url" content="https://lunghaolee.github.io/emobank.html"><meta property="og:image" content="https://lunghaolee.github.io/assets/lhlee.png"><meta property="og:description" content="Valence–arousal resources for Chinese dimensional sentiment analysis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css" />
+  <meta name="citation_title" content="Chinese EmoBank: Building Valence-Arousal Resources for Dimensional Sentiment Analysis"><meta name="citation_publication_date" content="2022"><meta name="citation_author" content="Lung-Hao Lee"><meta name="citation_author" content="Jian-Hong Li"><meta name="citation_author" content="Liang-Chih Yu"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Chinese EmoBank: Building Valence-Arousal Resources for Dimensional Sentiment Analysis", "author": [{"@type": "Person", "name": "Lung-Hao Lee"}, {"@type": "Person", "name": "Jian-Hong Li"}, {"@type": "Person", "name": "Liang-Chih Yu"}], "url": "https://lunghaolee.github.io/emobank.html"}</script></head><body id="top"><a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="navbar container" aria-label="Primary navigation">
+    <a class="brand" href="index.html" aria-label="Lung-Hao Lee homepage">
+      <span class="brand-mark">LH</span>
+      <span class="brand-text">Lung-Hao Lee / 李龍豪</span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-menu">
+      ☰
+    </button>
+    <ul class="nav-links" id="primary-menu">
+      <li><a href="about.html">About</a></li>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="datasets.html">Datasets</a></li><li><a href="publications.html">Publications</a></li>
+      <li><a href="teaching.html">Teaching</a></li>
+      <li><a href="activities.html">Activities</a></li>
+      <li><a href="https://ainlp.tw/" target="_blank" rel="noopener noreferrer">Lab <span class="sr-only">(opens in new tab)</span></a></li>
+    </ul>
+  <button id="mode" aria-label="Dark mode" aria-pressed="false">◐</button></nav>
+</header>
+<main id="main"><section class="page-hero"><div class="container"><p class="section-kicker">Chinese EmoBank</p><h1>Chinese EmoBank: Building Valence-Arousal Resources for Dimensional Sentiment Analysis</h1><p>Valence–arousal resources for Chinese dimensional sentiment analysis.</p></div></section><section class="container study"><div class="actions"><a href="https://dl.acm.org/doi/pdf/10.1145/3489141" target="_blank" rel="noopener noreferrer">PDF</a><a href="https://github.com/NYCU-NLP/Chinese-EmoBank" target="_blank" rel="noopener noreferrer">Dataset</a><a href="https://doi.org/10.1145/3489141" target="_blank" rel="noopener noreferrer">DOI</a><a href="assets/lee-etal-2022-chinese-emobank.bib" download>BibTeX ↓</a></div><section class="highlight"><p class="section-kicker">Research highlight</p>
+    <h2>How does emotional meaning change with context?</h2><p>Chinese EmoBank pairs two lexicons with two corpora. Each resource records how readers rate both pleasantness and intensity, from individual words to passages containing several sentences.</p><div class="metrics"><div><b>14,061</b>Rated items</div><div><b>4</b>Text levels</div><div><b>2</b>Affective dimensions</div></div>
+    <figure><h3>Rated items by text level</h3><div class="bar"><span>Words</span><span class="track" aria-hidden="true"><i style="width:100.000%"></i></span><b>5,512</b></div><div class="bar"><span>Phrases</span><span class="track" aria-hidden="true"><i style="width:54.390%"></i></span><b>2,998</b></div><div class="bar"><span>Sentences</span><span class="track" aria-hidden="true"><i style="width:46.843%"></i></span><b>2,582</b></div><div class="bar"><span>Longer texts</span><span class="track" aria-hidden="true"><i style="width:53.864%"></i></span><b>2,969</b></div><figcaption>CVAW contains words, CVAP contains phrases, CVAS contains single sentences and CVAT contains multi-sentence texts.</figcaption></figure>
+    <p class="finding">The two corpora provide 5,551 sentence and passage examples for evaluating sentiment in context.</p><h3>Research contribution</h3><p>The annotations include the mean and standard deviation of reader ratings. Two sentences can have similar mean valence but very different levels of agreement. Researchers can use the spread of ratings to examine where predictions are hardest to interpret.</p><h3>From reader judgments to ratings</h3><ol class="method-flow"><li><b>Collect</b><span>Sample words, phrases, sentences and passages.</span></li><li><b>Rate</b><span>Readers assess valence and arousal with the Self-Assessment Manikin.</span></li><li><b>Review</b><span>Filter unsuitable texts and outlying responses, then report means and dispersion.</span></li></ol><figure><h3>Where four Chinese words fall in affective space</h3>
+    <svg class="va" viewBox="0 0 550 375" role="img" aria-label="Mean valence and arousal ratings for four words. Coordinates follow the plot.">
+    <g stroke="var(--line)" fill="none"><path d="M60 24v288 M60 24h464"/><path d="M118 24v288 M60 60h464"/><path d="M176 24v288 M60 96h464"/><path d="M234 24v288 M60 132h464"/><path d="M292 24v288 M60 168h464"/><path d="M350 24v288 M60 204h464"/><path d="M408 24v288 M60 240h464"/><path d="M466 24v288 M60 276h464"/><path d="M524 24v288 M60 312h464"/></g>
+    <path stroke="var(--muted)" stroke-dasharray="5 4" d="M292 24v288 M60 168h464"/>
+    <g fill="currentColor"><text x="60" y="335">1</text><text x="42" y="317">1</text><text x="176" y="335">3</text><text x="42" y="245">3</text><text x="292" y="335">5</text><text x="42" y="173">5</text><text x="408" y="335">7</text><text x="42" y="101">7</text><text x="524" y="335">9</text><text x="42" y="29">9</text><text x="292" y="363">Valence</text><text transform="translate(17 168) rotate(-90)">Arousal</text></g>
+    <g fill="var(--blue)" font-weight="700"><g transform="translate(199.2 240.0)"><circle r="7"/><text y="-15">乏味</text></g><g transform="translate(361.6 276.0)"><circle r="7"/><text y="-15">放鬆</text></g><g transform="translate(454.4 88.79999999999998)"><circle r="7"/><text y="-15">勝利</text></g><g transform="translate(141.2 103.20000000000002)"><circle r="7"/><text y="-15">痛苦</text></g></g></svg>
+    <ul class="coordinates" lang="zh-Hant"><li><b>乏味</b> (3.4, 3.0)</li><li><b>放鬆</b> (6.2, 2.0)</li><li><b>勝利</b> (7.8, 7.2)</li><li><b>痛苦</b> (2.4, 6.8)</li></ul>
+    <figcaption>Coordinates show mean valence and arousal on a nine-point scale. These four published examples illustrate the axes, not the distribution of the full lexicon. <a href="https://github.com/NYCU-NLP/Chinese-EmoBank" target="_blank" rel="noopener noreferrer">Source · CVAW</a></figcaption></figure>
+        <p class="finding">Both 放鬆 and 勝利 have positive valence. Their mean arousal scores differ by 5.2 points, a contrast that a single positive label would hide.</p>
+        <h3>What the baseline experiments found</h3>
+        <p>The authors compared lexicon, regression and neural methods. BERT led the neural baselines for both dimensions. Across the models tested, predicting ratings for single sentences was harder than for longer texts. The two corpora also differ in source, so the comparison cannot isolate the effect of text length.</p>
+        <a href="https://doi.org/10.1145/3489141" target="_blank" rel="noopener noreferrer">Chinese EmoBank · Section 4.2, Tables 12–14 ↗</a>
+    <div class="actions"><span>Sources</span><a href="https://github.com/NYCU-NLP/Chinese-EmoBank" target="_blank" rel="noopener noreferrer">Chinese EmoBank · Resource statistics ↗</a>
+    <a href="https://doi.org/10.1145/3489141" target="_blank" rel="noopener noreferrer">Paper ↗</a></div></section><h2>Publication</h2><p><strong>Lung-Hao Lee</strong>, Jian-Hong Li, and Liang-Chih Yu*</p><p class="venue">ACM Transactions on Asian and Low-Resource Language Information Processing, 21(4), Article 65, 1-18.</p><details><summary>Abstract</summary><p>An increasing amount of research has recently focused on dimensional sentiment analysis that represents affective states as continuous numerical values on multiple dimensions, such as valence-arousal (VA) space. Compared to the categorical approach that represents affective states as distinct classes (e.g., positive and negative), the dimensional approach can provide more fine-grained (real-valued) sentiment analysis. However, dimensional sentiment resources with valence-arousal ratings are very rare, especially for the Chinese language. Therefore, this study aims to: (1) Build a Chinese valence-arousal resource called Chinese EmoBank, the first Chinese dimensional sentiment resource featuring various levels of text granularity including 5,512 single words, 2,998 multi-word phrases, 2,582 single sentences, and 2,969 multi-sentence texts. The valence-arousal ratings are annotated by crowdsourcing based on the Self-Assessment Manikin (SAM) rating scale. A corpus cleanup procedure is then performed to improve annotation quality by removing outlier ratings and improper texts. (2) Evaluate the proposed resource using different categories of classifiers such as lexicon-based, regression-based, and neural-network-based methods, and comparing their performance to a similar evaluation of an English dimensional sentiment resource.</p></details><details><summary>BibTeX</summary><pre>@article{lee-etal-2022-chinese-emobank,
+author = {Lee, Lung-Hao and Li, Jian-Hong and Yu, Liang-Chih},
+title = {Chinese EmoBank: Building Valence-Arousal Resources for Dimensional Sentiment Analysis},
+year = {2022},
+issue_date = {July 2022},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+volume = {21},
+number = {4},
+issn = {2375-4699},
+url = {https://doi.org/10.1145/3489141},
+doi = {10.1145/3489141},
+abstract = {An increasing amount of research has recently focused on dimensional sentiment analysis that represents affective states as continuous numerical values on multiple dimensions, such as valence-arousal (VA) space. Compared to the categorical approach that represents affective states as distinct classes (e.g., positive and negative), the dimensional approach can provide more fine-grained (real-valued) sentiment analysis. However, dimensional sentiment resources with valence-arousal ratings are very rare, especially for the Chinese language. Therefore, this study aims to: (1) Build a Chinese valence-arousal resource called Chinese EmoBank, the first Chinese dimensional sentiment resource featuring various levels of text granularity including 5,512 single words, 2,998 multi-word phrases, 2,582 single sentences, and 2,969 multi-sentence texts. The valence-arousal ratings are annotated by crowdsourcing based on the Self-Assessment Manikin (SAM) rating scale. A corpus cleanup procedure is then performed to improve annotation quality by removing outlier ratings and improper texts. (2) Evaluate the proposed resource using different categories of classifiers such as lexicon-based, regression-based, and neural-network-based methods, and comparing their performance to a similar evaluation of an English dimensional sentiment resource.},
+journal = {ACM Trans. Asian Low-Resour. Lang. Inf. Process.},
+month = jan,
+articleno = {65},
+numpages = {18},
+keywords = {Valence-arousal prediction, dimensional sentiment analysis, affective computing}
+}</pre><button class="copybib">Copy BibTeX</button> <a href="assets/lee-etal-2022-chinese-emobank.bib" download>Download .bib</a></details><p><a href="publications.html#J18">All publications →</a></p></section></main>
+<a id="up" href="#top" aria-label="Back to top" hidden>↑</a><footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <strong>© 2026 Lung-Hao Lee · National Yang Ming Chiao Tung University</strong>
+      <p>Last updated: December 2026</p>
+    </div>
+    <div class="footer-links" aria-label="Footer links">
+      <a href="mailto:lhlee@nycu.edu.tw">Email</a>
+      <a href="https://scholar.google.com/citations?user=OKAf0wwAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+      <a href="https://ainlp.tw/" target="_blank" rel="noopener noreferrer">NYCU-NLP Lab</a>
+    </div>
+  </div>
+</footer>
+<script src="site.js"></script></body></html>

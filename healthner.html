@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chinese HealthNER | Lung-Hao Lee</title><meta name="description" content="A Chinese healthcare named entity recognition corpus for medical language understanding.">
+<link rel="canonical" href="https://lunghaolee.github.io/healthner.html"><link rel="icon" href="icon.svg"><link rel="alternate" type="application/rss+xml" href="news.xml" title="News">
+<meta property="og:title" content="Chinese HealthNER | Lung-Hao Lee"><meta property="og:type" content="website"><meta property="og:url" content="https://lunghaolee.github.io/healthner.html"><meta property="og:image" content="https://lunghaolee.github.io/assets/lhlee.png"><meta property="og:description" content="A Chinese healthcare named entity recognition corpus for medical language understanding.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css" />
+  <meta name="citation_title" content="Multiple Embeddings Enhanced Multi-Graph Neural Networks for Chinese Healthcare Named Entity Recognition"><meta name="citation_publication_date" content="2021"><meta name="citation_author" content="Lung-Hao Lee"><meta name="citation_author" content="Yi Lu"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Multiple Embeddings Enhanced Multi-Graph Neural Networks for Chinese Healthcare Named Entity Recognition", "author": [{"@type": "Person", "name": "Lung-Hao Lee"}, {"@type": "Person", "name": "Yi Lu"}], "url": "https://lunghaolee.github.io/healthner.html"}</script></head><body id="top"><a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="navbar container" aria-label="Primary navigation">
+    <a class="brand" href="index.html" aria-label="Lung-Hao Lee homepage">
+      <span class="brand-mark">LH</span>
+      <span class="brand-text">Lung-Hao Lee / 李龍豪</span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-menu">
+      ☰
+    </button>
+    <ul class="nav-links" id="primary-menu">
+      <li><a href="about.html">About</a></li>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="datasets.html">Datasets</a></li><li><a href="publications.html">Publications</a></li>
+      <li><a href="teaching.html">Teaching</a></li>
+      <li><a href="activities.html">Activities</a></li>
+      <li><a href="https://ainlp.tw/" target="_blank" rel="noopener noreferrer">Lab <span class="sr-only">(opens in new tab)</span></a></li>
+    </ul>
+  <button id="mode" aria-label="Dark mode" aria-pressed="false">◐</button></nav>
+</header>
+<main id="main"><section class="page-hero"><div class="container"><p class="section-kicker">Chinese HealthNER</p><h1>Multiple Embeddings Enhanced Multi-Graph Neural Networks for Chinese Healthcare Named Entity Recognition</h1><p>A Chinese healthcare named entity recognition corpus for medical language understanding.</p></div></section><section class="container study"><div class="actions"><a href="https://doi.org/10.1109/JBHI.2020.3048700" target="_blank" rel="noopener noreferrer">DOI</a><a href="https://github.com/NYCU-NLP/Chinese-HealthNER-Corpus" target="_blank" rel="noopener noreferrer">Dataset</a><a href="https://pubmed.ncbi.nlm.nih.gov/33385314/" target="_blank" rel="noopener noreferrer">Abstract · PubMed</a><a href="assets/lee-lu-2021-healthner.bib" download>BibTeX ↓</a></div><section class="highlight"><p class="section-kicker">Research highlight</p>
+    <h2>Finding medical entities in Chinese text</h2><p>Chinese text rarely marks word boundaries with spaces. A healthcare system must decide where each mention begins and ends, then distinguish terms such as symptoms, diseases and treatments.</p><div class="metrics"><div><b>30,692</b>Sentences</div><div><b>68,460</b>Entity mentions</div><div><b>10</b>Entity types</div></div>
+    <figure><h3>Entity mentions by type</h3><div class="bar"><span>Body</span><span class="track" aria-hidden="true"><i style="width:100.000%"></i></span><b>26,411</b></div><div class="bar"><span>Symptom</span><span class="track" aria-hidden="true"><i style="width:48.858%"></i></span><b>12,904</b></div><div class="bar"><span>Disease</span><span class="track" aria-hidden="true"><i style="width:38.162%"></i></span><b>10,079</b></div><div class="bar"><span>Chemical</span><span class="track" aria-hidden="true"><i style="width:25.876%"></i></span><b>6,834</b></div><div class="bar"><span>Treatment</span><span class="track" aria-hidden="true"><i style="width:11.768%"></i></span><b>3,108</b></div><div class="bar"><span>Examination</span><span class="track" aria-hidden="true"><i style="width:9.928%"></i></span><b>2,622</b></div><div class="bar"><span>Drug</span><span class="track" aria-hidden="true"><i style="width:8.425%"></i></span><b>2,225</b></div><div class="bar"><span>Time</span><span class="track" aria-hidden="true"><i style="width:6.297%"></i></span><b>1,663</b></div><div class="bar"><span>Supplement</span><span class="track" aria-hidden="true"><i style="width:5.774%"></i></span><b>1,525</b></div><div class="bar"><span>Instrument</span><span class="track" aria-hidden="true"><i style="width:4.123%"></i></span><b>1,089</b></div><figcaption>Counts combine the training and test sets. The training set contains 28,161 sentences and the test set contains 2,531.</figcaption></figure>
+    <p class="finding">Body, symptom, disease and chemical mentions account for 82.1% of annotations. Only 42 instrument mentions appear in the test set.</p><h3>Research contribution</h3><p>The ME-MGNN model combines information from radicals, characters and words. Multiple gated graph networks use these representations to locate and classify mentions. Because the types vary so much in frequency, reporting results by type can reveal errors that an overall score conceals.</p><h3>How ME-MGNN identifies mentions</h3><ol class="method-flow"><li><b>Represent</b><span>Combine radical, character and word embeddings.</span></li><li><b>Propagate</b><span>Gated graph networks update each character representation.</span></li><li><b>Decode</b><span>Identify mention boundaries and assign entity types.</span></li></ol>
+    <figure><h3>Reading a sentence without spaces</h3>
+    <p class="tagged" lang="zh-Hant">患者因<ruby>頭痛<rt>SYMP</rt></ruby>接受<ruby>電腦斷層掃描<rt>EXAM</rt></ruby>。</p>
+    <figcaption>Illustrative annotation, written for this page. 頭痛 is a symptom. 電腦斷層掃描 is an examination. The example illustrates the desired output and is not a model prediction.</figcaption></figure>
+    <div class="benchmark"><div><b>75.69</b>F1 score</div><p>The paper reports this overall score for ME-MGNN on the Chinese HealthNER benchmark. The distribution above shows why performance on uncommon types deserves separate analysis.</p></div>
+    <a href="https://pubmed.ncbi.nlm.nih.gov/33385314/" target="_blank" rel="noopener noreferrer">IEEE JBHI · Reported experimental result ↗</a>
+    <div class="actions"><span>Sources</span><a href="https://github.com/NYCU-NLP/Chinese-HealthNER-Corpus" target="_blank" rel="noopener noreferrer">HealthNER · Table 2 ↗</a>
+    <a href="https://pubmed.ncbi.nlm.nih.gov/33385314/" target="_blank" rel="noopener noreferrer">Paper ↗</a></div></section><h2>Publication</h2><p><strong>Lung-Hao Lee</strong>, and Yi Lu</p><p class="venue">IEEE Journal of Biomedical and Health Informatics, 25(7), 2801–2810.</p><details><summary>Study summary</summary><p>ME-MGNN represents Chinese text at the radical, character and word levels. Gated graph networks use these features to identify entity boundaries and assign one of ten healthcare labels. The paper reports an F1 score of 75.69 on the HealthNER benchmark.</p></details><details><summary>BibTeX</summary><pre>@article{lee-lu-2021-healthner,
+  title={Multiple Embeddings Enhanced Multi-Graph Neural Networks for Chinese Healthcare Named Entity Recognition},
+  author={Lee, Lung-Hao and Lu, Yi},
+  journal={IEEE Journal of Biomedical and Health Informatics},
+  volume={25},
+  number={7},
+  pages={2801--2810},
+  year={2021},
+  doi={10.1109/JBHI.2020.3048700},publisher={IEEE}
+}</pre><button class="copybib">Copy BibTeX</button> <a href="assets/lee-lu-2021-healthner.bib" download>Download .bib</a></details><p><a href="publications.html#J14">All publications →</a></p></section></main>
+<a id="up" href="#top" aria-label="Back to top" hidden>↑</a><footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <strong>© 2026 Lung-Hao Lee · National Yang Ming Chiao Tung University</strong>
+      <p>Last updated: December 2026</p>
+    </div>
+    <div class="footer-links" aria-label="Footer links">
+      <a href="mailto:lhlee@nycu.edu.tw">Email</a>
+      <a href="https://scholar.google.com/citations?user=OKAf0wwAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+      <a href="https://ainlp.tw/" target="_blank" rel="noopener noreferrer">NYCU-NLP Lab</a>
+    </div>
+  </div>
+</footer>
+<script src="site.js"></script></body></html>
